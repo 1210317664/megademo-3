@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MEGADEMO Player — Amiga Demo Scene Effects</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>MEGADEMO Player</h1>
+    <p>Amiga demo-scene inspired effects bundle for the web.</p>
+  </header>
+
+  <main>
+    <section id="player">
+      <canvas id="screen" width="800" height="480"></canvas>
+      <div id="controls">
+        <button id="prev">◀ Prev</button>
+        <button id="play">Play</button>
+        <button id="next">Next ▶</button>
+        <label for="autoplay">Autoplay</label>
+        <input type="checkbox" id="autoplay" checked />
+        <label for="fps">FPS</label>
+        <input id="fps" type="range" min="15" max="60" value="60">
+        <span id="fpsVal">60</span>
+      </div>
+      <aside id="playlist">
+        <h2>Effects</h2>
+        <ol id="effectsList"></ol>
+      </aside>
+    </section>
+  </main>
+
+  <footer>
+    <small>Inspired by Amiga demo-scene visuals. Built for modern web browsers.</small>
+  </footer>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
